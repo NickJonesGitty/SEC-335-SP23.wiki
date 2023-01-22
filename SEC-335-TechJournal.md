@@ -1,1 +1,1 @@
-Welcome to the SEC-335-SP23 wiki!
+Tech Journal entries entered by week for SEC-335 Spring 2023. 
