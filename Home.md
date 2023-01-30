@@ -6,4 +6,10 @@
 
 ## Week 02 
 
+[Host Discovery](https://github.com/NickJonesGitty/SEC-335-SP23/wiki/Week-02---Activity-2.1-Host-Discovery)
+
+[Port Scanning 1](https://github.com/NickJonesGitty/SEC-335-SP23/wiki/Week-02---Lab-2.1---Port-Scanning-1)
+
+[Port Scanning 2](https://github.com/NickJonesGitty/SEC-335-SP23/wiki/Week-02-Lab-2.2-Port-Scanning-2)
+
 ## Week 03 
