@@ -1,8 +1,14 @@
+README
+
 [SEC335-TechJournal.README](https://github.com/NickJonesGitty/SEC-335-SP23/wiki/SEC-335-TechJournal) 
+
+---
 
 ## Week 01 
 
 [Activity 1.2 - Passive Recon](https://github.com/NickJonesGitty/SEC-335-SP23/wiki/Week-01---Passive-Reconnaissance)
+
+---
 
 ## Week 02 
 
@@ -12,4 +18,8 @@
 
 [Lab 2.2 - Port Scanning 2](https://github.com/NickJonesGitty/SEC-335-SP23/wiki/Week-02-Lab-2.2-Port-Scanning-2)
 
+---
+
 ## Week 03 
+
+[Class Activity 3.1 - DNS Enumeration](https://github.com/NickJonesGitty/SEC-335-SP23/wiki/Class-Activity-3.1---DNS-Enumeration)
