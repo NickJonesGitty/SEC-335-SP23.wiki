@@ -57,8 +57,7 @@ Scanning range of ports:
 Scanning list of ports: ```sudo nmap -A 10.0.17.45 -p 135,139,445,3389```
 
 ## Reflection
-Note: when trying to view ARP packets and other packets from the same devices in Wireshark filter for ethernet as ARP does not contain the IP address in the IP field.
 
-Enable Network discovery and file and printer sharing on both Private and Guest or Public.
+Note: Wireshark traffic ARP does not contain the IP address in the IP field.
 
-Overall this lab was quite smooth. The only few things to really take note of are mentioned above. It is fascinating how much information we are able to get from one host with one port by using nmap -A.
+- This lab intended to have students work with scanning tools and respective parameters in order to determine port information. This lab went smoothly from what I remember. It is cool how much information nmap and parameters are able to retrieve. Any specifics are outlined in the lab above. Each parameter has a different objective, thus make sure you are using the correct parameters to receive the correct results.  
