@@ -23,3 +23,7 @@
 ## Week 03 
 
 [Class Activity 3.1 - DNS Enumeration](https://github.com/NickJonesGitty/SEC-335-SP23/wiki/Class-Activity-3.1---DNS-Enumeration)
+
+## Week 04
+
+[Class Activity 4.1 - Cupcake Exploitation](https://github.com/NickJonesGitty/SEC-335-SP23/wiki/Class-Activity-4.1---CupcakeShire.org)
