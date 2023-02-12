@@ -1,8 +1,16 @@
 ## Pre-Lab
 
-Leverage DNS services to find more information about the targets on networks. DNS can offer a lot of information to penetration testers. By studying hostnames, naming conventions, hierarchical namespaces, and IP resolution, testers can refine their attack strategies to exploit a poorly configured DNS server with valuable information.
+_i._ Leverage DNS services to find more information about the targets on networks.
 
-**Script**: [DNS-Resolver=Script](https://github.com/NickJonesGitty/SEC-335-SP23/blob/main/Week3/dns-resolver-jones.sh)
+_ii._ DNS can offer a lot of information to penetration testers. 
+
+_iii._ By studying hostnames, naming conventions, hierarchical namespaces, and IP resolution, testers can refine their attack strategies to exploit a poorly configured DNS server with valuable information.
+
+### **Scripts**: 
+
+[DNS-Resolver=Script](https://github.com/NickJonesGitty/SEC-335-SP23/blob/main/Week3/dns-resolver-jones.sh)
+
+[dns-resolver1](https://github.com/NickJonesGitty/SEC-335-SP23/blob/main/Week3/dnsresolver.ps1)
 
 ## DNS Enumeration
 
