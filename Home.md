@@ -27,3 +27,7 @@
 ## Week 04
 
 [Class Activity 4.1 - Cupcake Exploitation](https://github.com/NickJonesGitty/SEC-335-SP23/wiki/Class-Activity-4.1---CupcakeShire.org)
+
+---
+
+[Assignment 4.1 - Breaking Into Kali](https://github.com/NickJonesGitty/SEC-335-SP23/wiki/Assignment-5.1-Breaking-Into-Kali)
