@@ -35,3 +35,5 @@
 ## Week 05
 
 [Assignment 5.1 - Breaking Into Kali](https://github.com/NickJonesGitty/SEC-335-SP23/wiki/Assignment-5.1-Breaking-Into-Kali)
+
+[Lab 5.1 - Password Guessing](https://github.com/NickJonesGitty/SEC-335-SP23/wiki/Lab-5.1-Password-Guessing)
