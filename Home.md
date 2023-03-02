@@ -1,4 +1,4 @@
-## README
+[Lab 6.1 Cracking Linux Passwords](https://github.com/NickJonesGitty/SEC-335-SP23/wiki/Cracking-Linux-Passwords-(6.1))## README
 
 [SEC335-TechJournal.README](https://github.com/NickJonesGitty/SEC-335-SP23/wiki/SEC-335-TechJournal) 
 
