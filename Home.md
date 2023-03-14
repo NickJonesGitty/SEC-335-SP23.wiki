@@ -44,4 +44,10 @@
 
 [Lab 6.1 - Stolen Password Vault](https://github.com/NickJonesGitty/SEC-335-SP23/wiki/Collected-Passwords)
 
-[Lab 6.1 Cracking Linux Passwords](https://github.com/NickJonesGitty/SEC-335-SP23/wiki/Cracking-Linux-Passwords-(6.1))
+[Lab 6.1 - Cracking Linux Passwords](https://github.com/NickJonesGitty/SEC-335-SP23/wiki/Cracking-Linux-Passwords-(6.1))
+
+---
+
+## Week 08
+
+[Lab 7.1 - Exploiting Pippin](https://github.com/NickJonesGitty/SEC-335-SP23/wiki/Lab-7.1-Exploiting-Pippin)
