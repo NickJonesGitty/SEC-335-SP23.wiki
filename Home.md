@@ -52,3 +52,5 @@
 
 [Lab 7.1 - Exploiting Pippin](https://github.com/NickJonesGitty/SEC-335-SP23/wiki/Lab-7.1-Exploiting-Pippin)
 
+[Lab 8.1 - Weevely](https://github.com/NickJonesGitty/SEC-335-SP23/wiki/Lab-8.1---Weevely)
+
