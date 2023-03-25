@@ -54,3 +54,5 @@
 
 [Lab 8.1 - Weevely](https://github.com/NickJonesGitty/SEC-335-SP23/wiki/Lab-8.1---Weevely)
 
+[Lab 8.2 - Reverse Shells](https://github.com/NickJonesGitty/SEC-335-SP23/wiki/Lab-8.2---Reverse-Shells)
+
