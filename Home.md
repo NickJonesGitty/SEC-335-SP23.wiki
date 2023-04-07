@@ -56,3 +56,7 @@
 
 [Lab 8.2 - Reverse Shells](https://github.com/NickJonesGitty/SEC-335-SP23/wiki/Lab-8.2---Reverse-Shells)
 
+## Week 09
+
+[Lab 9.2 - Exploiting Gloin](https://github.com/NickJonesGitty/SEC-335-SP23/wiki/Lab-9.2---Exploiting-Gloin)
+
