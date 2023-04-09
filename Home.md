@@ -60,3 +60,7 @@
 
 [Lab 9.2 - Exploiting Gloin](https://github.com/NickJonesGitty/SEC-335-SP23/wiki/Lab-9.2---Exploiting-Gloin)
 
+## Week 10
+
+[Lab 10.1 - Linux File Permissions](https://github.com/NickJonesGitty/SEC-335-SP23/wiki/Lab-10.1-Linux-File-Permissions)
+
