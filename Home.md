@@ -72,5 +72,6 @@
 
 ## Week 11
 
+[Lab 11.1 - Metasploit](https://github.com/NickJonesGitty/SEC-335-SP23/wiki/Lab-11.1---Metasploit)
 
 
